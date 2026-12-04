@@ -24,7 +24,7 @@ Este espaço reúne os repositórios, bibliotecas e soluções tecnológicas des
 * **BuscaDOE** — Sistema inteligente de busca, indexação e monitoramento do Diário Oficial do Estado.
 * **e-PGE** — Plataforma de apoio à tramitação, gestão administrativa e fluxos internos da Procuradoria.
 * **SIGESPROJ** — Sistema de Gestão de Projetos e acompanhamento de entregas institucionais.
-* **SIPRA** — Sistema de Investigação Patrimonial e Recuperação de Ativos.
+* **SIDA** — Sistema de Inteligência da dívida ativa..
 
 ---
 
